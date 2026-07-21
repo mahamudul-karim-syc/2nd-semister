@@ -1,0 +1,6 @@
+No nagative cycle detcted
+0 -> 0
+1 -> 5
+2 -> 6
+3 -> 6
+4 -> 7
